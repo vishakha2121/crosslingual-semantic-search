@@ -59222,29 +59222,3 @@ pnpm-debug.log*
 .coverage
 .coverage.*
 htmlcov/
-.tox/
-.nox/
-coverage.xml
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Node.js Dependencies
-node_modules/
-frontend/node_modules/
-
-# Frontend Build Files
-dist/
-build/
-.vite/
-.next/
-.nuxt/
-
-# Environment and Local Configuration
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# IDE Configuration
-.vscode/
